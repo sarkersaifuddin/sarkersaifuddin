@@ -18,7 +18,7 @@
 
 ---
 
-## 👨‍💻 About Me
+# 👨‍💻 About Me
 
 - 🔭 I’m currently working on Hostel Shared Expense, Meal Management & Bill Splitter – A University Project
 
